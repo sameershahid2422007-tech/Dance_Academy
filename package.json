@@ -1,0 +1,20 @@
+{
+  "name": "dance-academy",
+  "version": "1.0.0",
+  "description": "This is a website for popular dance academy",
+  "repository": {
+    "type": "git",
+    "url": "Full stact"
+  },
+  "license": "ISC",
+  "author": "Sameer",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pug": "^3.0.4"
+  }
+}
