@@ -7,6 +7,17 @@
     box-sizing: border-box;
     font-family: "yeon sung", system-ui;
 }
+#logo{
+    display: flex;
+    color: white;
+    align-items: center;
+    margin: 0 14px;
+    font-size: 28px;
+    margin-right: 40px;
+
+}
+#logo img{height: 42px;
+filter: invert(1)}
 #navbar{
     background-color: #d43b3b;
     padding: 18px 14px;
@@ -14,7 +25,7 @@
 #navbar ul{
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    align-items: center;
 }
 #navbar li {
 list-style: none;
@@ -35,7 +46,7 @@ color: black;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: center / cover no-repeat url(/static/bg.jpg);
+    background: center / cover no-repeat url(/static/img/bg.jpg);
    height: 425px;
    background-color: red;
    font-size: 65px;
@@ -70,9 +81,29 @@ color: black;
 }
 .card h3{ 
     text-align: center;
-    margin: 12px;
+    margin: 0 12px;
+    margin-top: 24px;
     font-family: Arial, Helvetica, sans-serif;
 }
+
+.card-box{
+    display: f;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.card-img{
+    height: 131px;
+    padding: 0 14px;
+    margin: 5px 9px;
+}
+.card-img img{
+    height: inherit;
+}
+.card-content{ padding: 0 10px;}
+.card-content p{font-size: 19px;}
+
+
 #sponsersSection{
     height: 326px;
     background-color: #fbd6d6c7;
