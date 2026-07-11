@@ -1,0 +1,49 @@
+extends base.pug
+
+block scripts
+  script(src='/.static/index.js')
+
+block style 
+  style
+      include ../static/style.css
+
+block content 
+  
+
+    section#introSection
+         div  Welcome to Sameer's Dance Academy 
+         div.small Eat Sleep Dance Repeat 
+
+    section#missionsSection
+           h2.font Our Missions
+           div.container
+                div.card
+                    h3 Dance Perfection
+                    div.card-box
+                        div.card-img
+                            img(src="/static/img/first.png")
+                        div.card-content
+                           p This is the best dance academy of the universe
+
+                div.card  
+                    h3 Dance the way you like.
+                    div.card-box
+                         div.card-img
+                            img(src="/static/img/second.png")
+                    div.card-content
+                        p This is the best dance academy of the universe
+
+                div.card
+                    h3 Expert Teaching
+                     div.card-box
+                        div.card-img
+                            img(src="/static/img/third.png")
+                        div.card-content
+                            p This is the best dance academy of the universe 
+    section#sponsersSection
+          h2.font  Our sponsers 
+          div#sponsors 
+              img(src="/static/img/win.png", alt="Sponsor Image", Class="spImage")
+              img(src="/static/img/google.png", alt="Sponsor Image", Class="spImage")
+              img(src="/static/img/skype.png", alt="Sponsor Image", Class="spImage")
+              img(src="/static/img/apple.png", alt="Sponsor Image", Class="spImage")
