@@ -2,6 +2,28 @@ const express = require("express")
 const app = express();
 const path = require('path');
 const port = 8000;
+// Mongoose added
+const mongoose = require('mongoose');
+const bodyparser = require('body-parser');
+
+main().catch(err => console.log(err));
+
+async function main() {
+  await mongoose.connect('mongodb://127.0.0.1:27017/contactDance');
+
+  
+}
+
+// mongoose sechema
+const contactSchema = new mongoose.Schema({
+  Name: String,
+  Email: String,
+  address: String,
+  Phone: String,
+  desc: String,
+});
+
+const Contact = mongoose.model('Contact', contactSchema);
 
 // EXPRESS SPECIFIC STUFF 
 // For serving static files 
@@ -40,6 +62,20 @@ app.get('/contact', (req,res)=>{
     
     // 200 for professional web 
     res.status(200).render('contact.pug',params)
+})
+
+// to use post request install npm.cmd i body-parser
+app.post('/contact', (req,res)=>{
+    // To declare new vari for collect obj or create new Collection
+    const  myData = new Contact(req.body);
+    myData.save().then(()=>{
+        res.send("This item has been saved in the database")
+    }).catch(()=>{
+        res.status(400).render("This item has not been saved in the database")
+    })
+    
+    // // 200 for professional web 
+    // res.status(200).render('contact.pug',params)
 })
 
 // For serving Server
